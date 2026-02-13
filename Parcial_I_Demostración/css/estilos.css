@@ -1,0 +1,97 @@
+
+/*CASO 1 – Variables CSS*/
+:root {
+    --primary-color: #0b2c4d;
+}
+
+.caso1 h1 {
+    color: var(--primary-color);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/*CASO 2 – Tipografía fluida*/
+.caso2 p {
+    color: #444;
+    font-size: clamp(15px, 2vw, 18px);
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 70ch;
+    margin: auto;
+}
+
+/*CASO 3 – Flexbox*/
+.info {
+    background-color: #e6f2ff;
+    color: #003366;
+    font-family: Verdana, sans-serif;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+/*CASO 4 – Botón interactivo*/
+.caso4 button {
+    background-color: green;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.caso4 button:hover {
+    background-color: darkgreen;
+}
+
+.caso4 button:focus {
+    outline: 2px solid #000;
+}
+
+/*CASO 5 – Grid*/
+.card {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    max-width: 300px;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+/*CASO 6 – Media Queries*/
+.content {
+    column-count: 2;
+    column-gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .content {
+        column-count: 1;
+    }
+}
+
+/*Extra de la pagina*/
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+section {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+    color: #222;
+}
